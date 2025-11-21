@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Burguer - Cardápio Digital</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Modal carrinho -->
+  <div id="modal-carrinho" class="modal hidden">
+    <div class="modal-content">
+      <h3>Seu carrinho</h3>
+      <ul id="itens-carrinho"></ul>
+      <p><strong>Total:</strong> R$ <span id="total"></span></p>
+      <div class="form-group">
+        <label for="endereco">Endereço de entrega</label>
+        <input type="text" id="endereco" placeholder="Digite seu endereço completo" />
+      </div>
+      <div class="form-group">
+        <label for="pagamento">Forma de pagamento</label>
+        <select id="pagamento">
+          <option value="">Selecionar</option>
+          <option value="Dinheiro">Dinheiro</option>
+          <option value="Cartão de Crédito">Cartão de Crédito</option>
+          <option value="Cartão de Débito">Cartão de Débito</option>
+          <option value="Pix">Pix</option>
+        </select>
+      </div>
+      <button id="finalizar" class="btn-finalizar">Finalizar pedido</button>
+      <button onclick="fecharCarrinho()" class="btn-fechar">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Botão WhatsApp flutuante -->
+  <a
+    href="https://wa.me/5551999999999"
+    class="whatsapp-float"
+    target="_blank"
+    title="Atendimento via WhatsApp"
+  >
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Cabeçalho -->
+  <header class="header-com-imagem">
+    <div class="overlay"></div>
+    <div class="header-content">
+      <div class="logo-container">
+        <img src="./img/hamb-2.png" alt="Logo Red Burguer" class="logo" />
+      </div>
+      <div class="info">
+        <h1>Red Burguer</h1>
+        <p>Rua dos Açudes, 12, Campo Grande - MS</p>
+        <span id="status"></span>
+        <div id="countdown" class="countdown"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu -->
+  <main>
+    <section id="menu">
+      <h2>Conheça nosso menu</h2>
+      <div class="filtros">
+        <button data-cat="Todos">Todos</button>
+        <button data-cat="Burgers">Burgers</button>
+        <button data-cat="Combos">Combos</button>
+        <button data-cat="Bebidas">Bebidas</button>
+      </div>
+      <div class="cardapio" id="cardapio-container"></div>
+    </section>
+
+    <!-- Avaliações -->
+    <section id="avaliacoes">
+      <h2>O que dizem nossos clientes</h2>
+      <div class="carousel">
+        <div class="slide">“Melhor hambúrguer que já comi!” – Ana</div>
+        <div class="slide">“Entrega rápida e embalagem impecável.” – João</div>
+        <div class="slide">“Recomendo demais, sabor incrível.” – Maria</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <button id="ver-carrinho">(0) Itens no carrinho 🛒</button>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>

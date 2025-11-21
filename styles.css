@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  padding-bottom: 60px;
+}
+
+/* WhatsApp flutuante */
+.whatsapp-float {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header */
+.header-com-imagem {
+  position: relative;
+  background-image: url('./img/bg.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  position: relative;
+}
+.logo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+.info h1 {
+  font-size: 28px;
+}
+.info p {
+  font-size: 14px;
+  color: #ddd;
+}
+#status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+.countdown {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+/* Menu */
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+#menu h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.filtros {
+  margin-bottom: 20px;
+}
+.filtros button {
+  padding: 8px 16px;
+  margin-right: 8px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.filtros button.active,
+.filtros button:hover {
+  background: #000;
+  color: white;
+}
+.cardapio {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.produto {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+.produto:hover {
+  transform: scale(1.02);
+}
+.produto .promo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #e60000;
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.produto img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.produto h4 {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.produto p small {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 5px;
+}
+.produto h5 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+.produto p strong {
+  font-size: 16px;
+}
+.produto button {
+  background-color: #000;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.produto button:hover {
+  background-color: #333;
+}
+
+/* Avaliações */
+#avaliacoes {
+  max-width: 800px;
+  margin: 40px auto;
+}
+#avaliacoes h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+.carousel {
+  position: relative;
+  overflow: hidden;
+  height: 80px;
+}
+.slide {
+  width: 100%;
+  padding: 0 20px;
+  position: absolute;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.slide.active {
+  opacity: 1;
+}
+
+/* Mapa */
+#localizacao {
+  max-width: 800px;
+  margin: 40px auto;
+}
+#localizacao h2 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+.mapa iframe {
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: #e60000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+#ver-carrinho {
+  font-size: 16px;
+  background: none;
+  border: none;
+  color: white;
+  font-weight: 600;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal.hidden {
+  display: none;
+}
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+}
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Botões */
+.btn-finalizar {
+  background-color: #28a745;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  margin-top: 10px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-finalizar:hover {
+  background-color: #218838;
+}
+.btn-fechar {
+  margin-top: 10px;
+  background: transparent;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+  .info h1 {
+    font-size: 22px;
+  }
+  #menu h2 {
+    font-size: 22px;
+  }
+  .cardapio {
+    grid-template-columns: 1fr;
+  }
+}
